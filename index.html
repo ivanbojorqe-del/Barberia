@@ -169,9 +169,10 @@ nav.scrolled{background:rgba(10,10,10,.95);backdrop-filter:blur(12px);border-bot
 /* SERVICIOS */
 .servicios{background:var(--negro2);}
 .servicios-grid{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  display:grid;grid-template-columns:repeat(3,1fr);
   gap:1px;margin-top:56px;border:1px solid rgba(255,255,255,.05);
 }
+@media(max-width:1000px){.servicios-grid{grid-template-columns:repeat(2,1fr);}}
 .servicio-card{
   background:var(--negro3);padding:36px 28px;
   position:relative;overflow:hidden;transition:background .3s;
